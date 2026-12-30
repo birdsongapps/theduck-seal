@@ -1,0 +1,33 @@
+{
+  "name": "@theduck/seal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Seals The Duck?!'s answers and quacks' notes between two friends' phones: X25519, HKDF-SHA256, XChaCha20-Poly1305, Ed25519",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birdsongapps/theduck-seal.git"
+  },
+  "homepage": "https://github.com/birdsongapps/theduck-seal#readme",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@noble/ciphers": "1.3.0",
+    "@noble/curves": "1.9.8",
+    "@noble/hashes": "1.8.2"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.28.5"
+}
